@@ -1,12 +1,15 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-
 /**
+ * Ejercicio 0X: "Texto del enunciado del ejercicio/problema...."
  *
- * @author User
+ * @author NombreAutor
+ * @version 1.0
  */
 public class Ejercicio0X_NomProb {
-    
-}
+    public static void main(String[] args) {
+        
+    }
+    }
+/***
+ * EVIDENCIA DEL RUN:
+ * Pegue aquí la evidencia de la ejecución del .java
+ */
