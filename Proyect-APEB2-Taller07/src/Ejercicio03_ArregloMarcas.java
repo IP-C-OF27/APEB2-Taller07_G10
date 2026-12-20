@@ -1,43 +1,43 @@
 import java.util.Arrays;
 import java.util.Scanner;
 /**
- * Ejercicio 03: "Genera una aplicación que permita ingresar valores a un 
- * arreglo de cadenas. El arreglo almacena el número de elementos que el 
- * usuario lo disponga. Se puede plantear el escenario que se ingresen nombres 
- * de marcas de vehículos.
- * Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo solo debe 
- * permitir ingresar ese número de elementos.
- * Considerar las siguientes excepciones, no se contabilizan dentro del número de elementos, marcas que empiecen con las letras A, C, T."
+ * Ejercicio 03: "Genera una aplicación que permita ingresar valores a un
+ * arreglo de cadenas. El arreglo almacena el número de elementos que el usuario
+ * lo disponga. Se puede plantear el escenario que se ingresen nombres de marcas
+ * de vehículos. Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo
+ * solo debe permitir ingresar ese número de elementos. Considerar las
+ * siguientes excepciones, no se contabilizan dentro del número de elementos,
+ * marcas que empiecen con las letras A, C, T."
  * @authors: Jostyn, Edison
  * @version 1.0
  */
 public class Ejercicio03_ArregloMarcas {
     public static void main(String[] args) {
-        Scanner tcl = new Scanner(System.in);
-        //SINTAXIS
-        //DECLARACION DEL ARREGLO   INICIALIZACION DEL ARREGLO
-        //tipoArreglo nomArr [] = new tipoArreglo [cantidadValores]
-        int cont = 0, lim;
-        System.out.print("Ingrese limite: ");
-        lim = tcl.nextInt();
-        String marcas[] = new String[lim];
+        int tamanio = 0;
         String marca;
-        while(cont < lim) {
+        Scanner tcl = new Scanner(System.in);
+        System.out.print("Ingrese tamanio: ");
+        tamanio = tcl.nextInt();
+        String marcas[] = new String[tamanio];
+        for (int i = 0; i < marcas.length; i++) {
             while (true) {
-            System.out.print("Ingrese la marca: ");
-            marca = tcl.next();
-            if (marca.charAt(0)!= 'A'&& marca.charAt(0)!= 'C' && 
-                marca.charAt(0)!= 'T') {
-                break;
+                System.out.print("Ingrese marca: ");
+                marca = tcl.next();
+                char ini = marca.charAt(0);
+                if (ini != 'A' && ini != 'C' && ini != 'T') {
+                    break;
+                } else {
+                    System.out.println("Error marca");
+                }
             }
+            marcas[i] = marca;
         }
-        marcas [cont] = marca;
-        cont ++;
-        }
-        System.out.println("MARCAS INGRESADAS: " + Arrays.toString(marcas));
+        System.out.print("Ingresos excitosos las marc son: ");
+        System.out.print(Arrays.toString(marcas));
     }
-    }
-/***
- * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+}
+
+/**
+ * *
+ * EVIDENCIA DEL RUN: Pegue aquí la evidencia de la ejecución del .java
  */
