@@ -1,6 +1,6 @@
 /**
  * Ejercicio 05: "Texto del enunciado del ejercicio/problema...."
- * @author NombreAutor
+ * @author: Edison, Jostyn
  * @version 1.0
  */
 public class Ejercicio05_PromedioEstudiantes {
@@ -26,6 +26,14 @@ public class Ejercicio05_PromedioEstudiantes {
     }
 }
 /***
- * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
- */
+* EVIDENCIA DEL RUN:
+* run:
+* Kimberly Gonzalez promedio: 10,00 promedio cualitativo Sobresaliente
+* Mark Hogan promedio: 10,00 promedio cualitativo Sobresaliente
+* Teresa Martinez promedio: 9,10 promedio cualitativo Sobresaliente
+* Julia Johnson promedio: 7,00 promedio cualitativo Bueno
+* Mark Cook promedio: 6,10 promedio cualitativo Bueno
+* Jennifer Manning promedio: 4,00 promedio cualitativo Regular
+* Juan Vasquez promedio: 8,00 promedio cualitativo Bueno
+* BUILD SUCCESSFUL (total time: 0 seconds)
+*/

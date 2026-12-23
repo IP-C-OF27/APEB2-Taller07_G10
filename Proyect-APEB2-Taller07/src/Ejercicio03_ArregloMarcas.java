@@ -8,7 +8,7 @@ import java.util.Scanner;
  * solo debe permitir ingresar ese número de elementos. Considerar las
  * siguientes excepciones, no se contabilizan dentro del número de elementos,
  * marcas que empiecen con las letras A, C, T."
- * @authors: Jostyn, Edison
+ * @authors: Edison, Jostyn
  * @version 1.0
  */
 public class Ejercicio03_ArregloMarcas {
@@ -36,8 +36,15 @@ public class Ejercicio03_ArregloMarcas {
         System.out.print(Arrays.toString(marcas));
     }
 }
-
 /**
- * *
- * EVIDENCIA DEL RUN: Pegue aquí la evidencia de la ejecución del .java
+* *
+* run:
+* Ingrese tamanio: 2
+* Ingrese marca: Toyota
+* Error marca
+* Ingrese marca: Casa
+* Error marca
+* Ingrese marca: Lapiz
+* Ingrese marca: Pastel
+* Ingresos excitosos las marc son: [Lapiz, Pastel]BUILD SUCCESSFUL (total time: 28 seconds)
  */

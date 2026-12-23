@@ -1,6 +1,4 @@
-
 import java.util.Random;
-
 /**
  * Ejercicio 07: "El primer ciclo paralelo C, cuenta con 24 estudiantes,
  * de los cuales al finalizar el ciclo, la Dirección de la carrera de 
@@ -14,7 +12,7 @@ import java.util.Random;
  * Listado de estudiantes con su nota por debajo del promedio.
  * Estudiante con la mejor calificación.
  * Estudiante con la calificación más baja."
- * @author Jostyn, Edison
+ * @author Edison, Jostyn
  * @version 1.0
  */
 public class Ejercicio07_CuentaCon24Estudiantes {

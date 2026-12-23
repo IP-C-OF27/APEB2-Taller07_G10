@@ -1,9 +1,6 @@
-
 import java.util.Scanner;
-
 /**
  * Ejercicio 06: "Analice el siguiente código
-
 Scanner entrada = new Scanner(System.in);
 String[] estudiantes = {"Kimberly", "Hogan", "Teresa", "Luis", "Mark", 
 * "Jennifer", "Alcides"};
